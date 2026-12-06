@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+# nifgen and other downloaded dependencies (Setup-Tools.ps1)
+tools/KrOutfit/vendor/
+# your own work: models, templates and outputs stay out of the repository
+work/
+out/
+*.mgsuit
+*.nif
+*.dds
+*.npz
+*.blend
+*.blend1
+*.pmx
